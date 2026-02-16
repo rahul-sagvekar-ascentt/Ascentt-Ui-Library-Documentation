@@ -7,9 +7,9 @@
   resolved "https://registry.yarnpkg.com/@alloc/quick-lru/-/quick-lru-5.2.0.tgz#7bf68b20c0a350f936915fcae06f58e32007ce30"
   integrity sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw==
 
-"@ascent/ui-library@file:../ascent-ui-library/ascent-ui-library-1.0.0.tgz":
+"@ascent/ui-library@file:../Ascent-Ui-Components-Library/ascent-ui-library-1.0.0.tgz":
   version "1.0.0"
-  resolved "file:../ascent-ui-library/ascent-ui-library-1.0.0.tgz#a039d16da64e1a8a75e84f3a82036f5f5e45ed5a"
+  resolved "file:../Ascent-Ui-Components-Library/ascent-ui-library-1.0.0.tgz#805053ceba759fdf6d70f1d3c3db6dbb64274b47"
   dependencies:
     tslib "^2.8.1"
 

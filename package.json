@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@ascent/ui-library": "file:../ascent-ui-library/ascent-ui-library-1.0.0.tgz",
+    "@ascent/ui-library": "file:../Ascent-Ui-Components-Library/ascent-ui-library-1.0.0.tgz",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.22.3"
